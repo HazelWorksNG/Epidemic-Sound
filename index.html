@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epidemic Sound Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <div class="logo-area">
+                <svg class="logo-icon" viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                </svg>
+                <span>Epidemic Sound</span>
+            </div>
+            <nav class="main-nav">
+                <a href="#" class="active">Music</a>
+                <a href="#">Sound Effects</a>
+                <a href="#">Pricing</a>
+                <a href="#">Enterprise</a>
+                <a href="#">How it works</a>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <button class="lang-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>EN</span>
+            </button>
+            <button class="login-btn">Log in</button>
+            <button class="trial-btn">Start free trial</button>
+        </div>
+    </header>
+    <main>
+        <div class="sub-nav">
+            <a href="#" class="active">Featured</a>
+            <a href="#">Genres</a>
+            <a href="#">Moods</a>
+            <a href="#">Themes</a>
+            <a href="#">Playlists</a>
+            <a href="#">New releases</a>
+        </div>
+
+        <div class="container">
+            <div class="hero-banner">
+                <div class="hero-content">
+                    <h1>Discover our royalty-free music for videos</h1>
+                    <p>Explore thousands of high-quality tracks to perfect your content. New music added daily.</p>
+                    
+                    <div class="search-wrapper">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input type="text" class="search-input" placeholder="Search for music, genres, moods or themes">
+                        <div class="search-shortcut">
+                            <span>⌘</span>
+                            <span>K</span>
+                        </div>
+                    </div>
+
+                    <div class="trending-tags">
+                        <span class="trending-label">Trending searches</span>
+                        <button class="tag">Cinematic</button>
+                        <button class="tag">Upbeat</button>
+                        <button class="tag">Vlog</button>
+                        <button class="tag">Corporate</button>
+                        <button class="tag">Ambient</button>
+                    </div>
+                </div>
+
+                <!-- Featured Track right-side widget card -->
+                <div class="hero-featured-card">
+                    <div class="hero-card-title">Featured track</div>
+                    <div class="hero-card-main">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=100&auto=format&fit=crop&q=80" alt="Ooyy" class="hero-card-thumb">
+                        <div class="hero-card-info">
+                            <h4>Ooyy</h4>
+                            <p>Future Feelings</p>
+                        </div>
+                        <button class="hero-card-play">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        </button>
+                    </div>
+                    <div class="hero-card-footer">
+                        <div class="mini-waveform">
+                            <span style="height: 12px;"></span>
+                            <span style="height: 24px;"></span>
+                            <span style="height: 16px;"></span>
+                            <span style="height: 8px;"></span>
+                            <span style="height: 20px;"></span>
+                            <span style="height: 12px;"></span>
+                            <span style="height: 28px;"></span>
+                            <span style="height: 16px;"></span>
+                            <span style="height: 8px;"></span>
+                            <span style="height: 20px;"></span>
+                        </div>
+                        <span>02:47</span>
+                    </div>
+                </div>
+            </div>
+
+            <section>
+                <div class="section-header">
+                    <h2>Browse by</h2>
+                    <a href="#" class="view-all">View all</a>
+                </div>
+                <div class="browse-grid">
+                    <div class="browse-card genre">
+                        <div class="browse-card-left">
+                            <div class="browse-icon-box">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                            </div>
+                            <div class="browse-card-info">
+                                <h3>Genres</h3>
+                                <p>Explore all genres</p>
+                            </div>
+                        </div>
+                        <svg class="browse-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </div>
+
+                    <div class="browse-card mood">
+                        <div class="browse-card-left">
+                            <div class="browse-icon-box">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                            </div>
+                            <div class="browse-card-info">
+                                <h3>Moods</h3>
+                                <p>Explore all moods</p>
+                            </div>
+                        </div>
+                        <svg class="browse-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </div>
+
+                    <div class="browse-card theme">
+                        <div class="browse-card-left">
+                            <div class="browse-icon-box">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <div class="browse-card-info">
+                                <h3>Themes</h3>
+                                <p>Explore all themes</p>
+                            </div>
+                        </div>
+                        <svg class="browse-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header">
+                    <h2>Trending tracks</h2>
+                    <div class="slider-controls">
+                        <button class="slider-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                        </button>
+                        <button class="slider-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tracks-grid">
+                    <!-- Track 1 -->
+                    <div class="track-card">
+                        <div class="track-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=300&auto=format&fit=crop&q=80" alt="Tell Me Now">
+                            <div class="track-overlay">
+                                <button class="track-play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                                <button class="track-add-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            </div>
+                        </div>
+                        <h4 class="track-title">1. Tell Me Now</h4>
+                        <p class="track-artist">Basixx</p>
+                        <p class="track-genre">Beats, Hip Hop</p>
+                    </div>
+
+                    <!-- Track 2 -->
+                    <div class="track-card">
+                        <div class="track-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=300&auto=format&fit=crop&q=80" alt="Mood For You">
+                            <div class="track-overlay">
+                                <button class="track-play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                                <button class="track-add-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            </div>
+                        </div>
+                        <h4 class="track-title">2. Mood For You</h4>
+                        <p class="track-artist">Ooyy</p>
+                        <p class="track-genre">R&B, Soul</p>
+                    </div>
+
+                    <!-- Track 3 -->
+                    <div class="track-card">
+                        <div class="track-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=300&auto=format&fit=crop&q=80" alt="Don't Wanna Wait">
+                            <div class="track-overlay">
+                                <button class="track-play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                                <button class="track-add-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            </div>
+                        </div>
+                        <h4 class="track-title">3. Don't Wanna Wait</h4>
+                        <p class="track-artist">Mindme</p>
+                        <p class="track-genre">Pop, Electronic</p>
+                    </div>
+
+                    <!-- Track 4 -->
+                    <div class="track-card">
+                        <div class="track-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=300&auto=format&fit=crop&q=80" alt="Focused">
+                            <span class="track-badge-new">New</span>
+                            <div class="track-overlay">
+                                <button class="track-play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                                <button class="track-add-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            </div>
+                        </div>
+                        <h4 class="track-title">4. Focused</h4>
+                        <p class="track-artist">Instrumental Version</p>
+                        <p class="track-genre">Hip Hop, Beats</p>
+                    </div>
+
+                    <!-- Track 5 -->
+                    <div class="track-card">
+                        <div class="track-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=300&auto=format&fit=crop&q=80" alt="Come Through">
+                            <div class="track-overlay">
+                                <button class="track-play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                                <button class="track-add-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            </div>
+                        </div>
+                        <h4 class="track-title">5. Come Through</h4>
+                        <p class="track-artist">Ooyy</p>
+                        <p class="track-genre">R&B, Soul</p>
+                    </div>
+
+                    <!-- Track 6 -->
+                    <div class="track-card">
+                        <div class="track-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=300&auto=format&fit=crop&q=80" alt="Not Too Late">
+                            <div class="track-overlay">
+                                <button class="track-play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                                <button class="track-add-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            </div>
+                        </div>
+                        <h4 class="track-title">6. Not Too Late</h4>
+                        <p class="track-artist">Flux Vortex</p>
+                        <p class="track-genre">Electronic, Chill</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header">
+                    <h2>Featured playlists</h2>
+                    <div class="slider-controls">
+                        <a href="#" class="view-all" style="margin-right: 12px;">View all</a>
+                        <button class="slider-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                        </button>
+                        <button class="slider-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="playlists-grid">
+                    <!-- Playlist 1 -->
+                    <div class="playlist-card">
+                        <div class="playlist-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop&q=80" alt="Creator's Picks">
+                        </div>
+                        <h4 class="playlist-title">Creator's Picks</h4>
+                        <p class="playlist-desc">The best of Epidemic Sound</p>
+                        <p class="playlist-tracks-count">50 tracks</p>
+                    </div>
+
+                    <!-- Playlist 2 -->
+                    <div class="playlist-card">
+                        <div class="playlist-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=300&auto=format&fit=crop&q=80" alt="Cinematic Essentials">
+                        </div>
+                        <h4 class="playlist-title">Cinematic Essentials</h4>
+                        <p class="playlist-desc">Powerful music for your story</p>
+                        <p class="playlist-tracks-count">100 tracks</p>
+                    </div>
+
+                    <!-- Playlist 3 -->
+                    <div class="playlist-card">
+                        <div class="playlist-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Vlog Vibes">
+                        </div>
+                        <h4 class="playlist-title">Vlog Vibes</h4>
+                        <p class="playlist-desc">Trendy music for everyday moments</p>
+                        <p class="playlist-tracks-count">75 tracks</p>
+                    </div>
+
+                    <!-- Playlist 4 -->
+                    <div class="playlist-card">
+                        <div class="playlist-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=300&auto=format&fit=crop&q=80" alt="Focus Flow">
+                        </div>
+                        <h4 class="playlist-title">Focus Flow</h4>
+                        <p class="playlist-desc">Stay focused, get things done</p>
+                        <p class="playlist-tracks-count">60 tracks</p>
+                    </div>
+
+                    <!-- Playlist 5 -->
+                    <div class="playlist-card">
+                        <div class="playlist-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=300&auto=format&fit=crop&q=80" alt="Chill House">
+                        </div>
+                        <h4 class="playlist-title">Chill House</h4>
+                        <p class="playlist-desc">Laid-back beats & grooves</p>
+                        <p class="playlist-tracks-count">80 tracks</p>
+                    </div>
+
+                    <!-- Playlist 6 -->
+                    <div class="playlist-card">
+                        <div class="playlist-art-wrapper">
+                            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=300&auto=format&fit=crop&q=80" alt="Upbeat Pop">
+                        </div>
+                        <h4 class="playlist-title">Upbeat Pop</h4>
+                        <p class="playlist-desc">Feel-good pop anthems</p>
+                        <p class="playlist-tracks-count">90 tracks</p>
+                    </div>
+                </div>
+            </section>
+
+            <section style="margin-bottom: 60px;">
+                <div class="section-header">
+                    <h2>New releases</h2>
+                    <div class="slider-controls">
+                        <a href="#" class="view-all" style="margin-right: 12px;">View all</a>
+                        <button class="slider-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                        </button>
+                        <button class="slider-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="releases-container">
+                    <!-- Release 1 -->
+                    <div class="release-item">
+                        <div class="release-left">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=100&auto=format&fit=crop&q=80" alt="Golden Light" class="release-thumb">
+                            <div class="release-info">
+                                <h4>Golden Light</h4>
+                                <p>Siine</p>
+                            </div>
+                        </div>
+                        <div class="release-right">
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            <span class="release-duration">3:18</span>
+                        </div>
+                    </div>
+
+                    <!-- Release 2 -->
+                    <div class="release-item">
+                        <div class="release-left">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=100&auto=format&fit=crop&q=80" alt="All In" class="release-thumb">
+                            <div class="release-info">
+                                <h4>All In</h4>
+                                <p>Nbhd Nick</p>
+                            </div>
+                        </div>
+                        <div class="release-right">
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            <span class="release-duration">2:59</span>
+                        </div>
+                    </div>
+
+                    <!-- Release 3 -->
+                    <div class="release-item">
+                        <div class="release-left">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=100&auto=format&fit=crop&q=80" alt="Back To Life" class="release-thumb">
+                            <div class="release-info">
+                                <h4>Back To Life</h4>
+                                <p>Hallman</p>
+                            </div>
+                        </div>
+                        <div class="release-right">
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            <span class="release-duration">2:47</span>
+                        </div>
+                    </div>
+
+                    <!-- Release 4 -->
+                    <div class="release-item">
+                        <div class="release-left">
+                            <img src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=100&auto=format&fit=crop&q=80" alt="Electric Dreams" class="release-thumb">
+                            <div class="release-info">
+                                <h4>Electric Dreams</h4>
+                                <p>Velveteen</p>
+                            </div>
+                        </div>
+                        <div class="release-right">
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            <span class="release-duration">3:07</span>
+                        </div>
+                    </div>
+
+                    <!-- Release 5 -->
+                    <div class="release-item">
+                        <div class="release-left">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=100&auto=format&fit=crop&q=80" alt="Horizons" class="release-thumb">
+                            <div class="release-info">
+                                <h4>Horizons</h4>
+                                <p>Dylan Sitts</p>
+                            </div>
+                        </div>
+                        <div class="release-right">
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            <span class="release-duration">3:21</span>
+                        </div>
+                    </div>
+
+                    <!-- Release 6 -->
+                    <div class="release-item">
+                        <div class="release-left">
+                            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=100&auto=format&fit=crop&q=80" alt="Falling Into You" class="release-thumb">
+                            <div class="release-info">
+                                <h4>Falling Into You</h4>
+                                <p>CLNGR</p>
+                            </div>
+                        </div>
+                        <div class="release-right">
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                            <button class="release-action-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                            <span class="release-duration">2:44</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="player-bar">
+            <div class="player-left">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=100&auto=format&fit=crop&q=80" alt="Player Art" class="player-thumb">
+                <div class="player-track-meta">
+                    <h4>Future Feelings</h4>
+                    <p>Ooyy</p>
+                </div>
+            </div>
+
+            <div class="player-center">
+                <div class="player-controls-btns">
+                    <button class="player-ctrl-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></button>
+                    <button class="player-ctrl-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg></button>
+                    <button class="player-main-play"><svg width="16" height="16" viewBox="0 0 24 24" fill="black"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
+                    <button class="player-ctrl-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg></button>
+                    <button class="player-ctrl-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></button>
+                </div>
+                <div class="player-timeline-wrapper">
+                    <span>00:58</span>
+                    <div class="player-progress-container">
+                        <div class="player-progress-bar"></div>
+                    </div>
+                    <span>02:47</span>
+                </div>
+            </div>
+
+            <div class="player-right">
+                <button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                <button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></button>
+                <button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></button>
+                <button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
